@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cz-spas.com/sitemap.xml
